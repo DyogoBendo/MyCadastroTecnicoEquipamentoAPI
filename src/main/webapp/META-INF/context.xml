@@ -6,8 +6,10 @@
               maxTotal="20"
               maxIdle="10"
               maxWaitMillis="-1"
-              username="user"
-              password="pass"
+
+              username="${db.username}"
+              password="${db.password}"
               driverClassName="org.postgresql.Driver"
-              url="jdbc:postgresql://localhost:5432/db"/>
+
+              url="jdbc:postgresql://${tecnico.db.host}:5432/${tecnico.db.name}"/>
 </Context>
